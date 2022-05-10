@@ -12,10 +12,6 @@ Build artifacts will be placed in  `<path>/ModelPolisher/target/`
 
 Additionally `gradle devel` is provided to easily run a non-release version with [Docker](#non-release).
 
-## Setting up necessary databases
-
-NOTE: `lightJar` requires `postgresql` database(s) to be set-up to run ModelPolisher.
-
 # Best Practices
 - Please include the prefix `issue #<issue-number>` in *every* commit message.
 If there is no issue that your commit belongs to, *create one*.
