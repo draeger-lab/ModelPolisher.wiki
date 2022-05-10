@@ -1,5 +1,5 @@
 Welcome to the ModelPolisher wiki!
 
 List of ModelPolisher Wiki Pages:
-* [Mostly Used Command Line Options](https://github.com/draeger-lab/ModelPolisher/wiki/Command-Line-Arguments]
-* [Mostly Used Command Line Options](https://github.com/draeger-lab/ModelPolisher/wiki/Development]
+* [Command Line Arguments](https://github.com/draeger-lab/ModelPolisher/wiki/Command-Line-Arguments)
+* [Development](https://github.com/draeger-lab/ModelPolisher/wiki/Development)
