@@ -1,4 +1,4 @@
-# <a name="build-instructions"></a>Build Instructions
+# Build Instructions
 
 ModelPolisher uses `gradle` to build. Make sure you have `gradle (version >= 5.0)` installed in your system before following the procedure below.
 
@@ -17,3 +17,26 @@ Additionally `gradle devel` is provided to easily run a non-release version with
 If there is no issue that your commit belongs to, *create one*.
 Doing this will link the commit to the message in GitHub (and most git client applications).
 This is essential to comprehend the development history and the current state of development on any open issues.
+
+# Local Development Setup
+
+We understand problems in setting-up database backend and that a developer would need to build ModelPolisher multiple times and making required changes in `java` Dockerfile will be a tedious task.
+We recommend the following practice for developers:
+1. Set up required databases by running `docker-compose up`.
+2. After making required changes in codebase build `jar` by `gradle fatJar`.
+3. Run the newly build jar using:
+```
+java -jar ./target/ModelPolisher-2.1.jar --input=<input> --output=<output> --output-combine=true --annotate-with-bigg=true --bigg-host=0.0.0.0 --bigg-port=1310 --add-adb-annotations=true --adb-host=0.0.0.0 --adb-port=1013
+```
+
+## Using a non-release jar with Docker
+
+Building using `gradle devel` builds a container with the local ModelPolisher jar.  
+This container can be used analogously to the release version, though either `-f docker-compose.devel.yml` needs to be 
+passed to each invocation of `docker-compose` or the `COMPOSE_FILE` environment variable  needs to be set so it points 
+to `docker-compose.devel.yml`, e.g. using `export COMPOSE_FILE=docker-compose.devel.yml` for sh or bash. 
+
+# Dependency License Report
+License information for dependencies can be created by running 'gradle generateLicenseReport'
+and is located in build/reports/dependency-license/index.html.
+This functionality is provided by the 'Gradle License Report' plugin (https://github.com/jk1/Gradle-License-Report).
