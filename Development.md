@@ -18,6 +18,14 @@ If there is no issue that your commit belongs to, *create one*.
 Doing this will link the commit to the message in GitHub (and most git client applications).
 This is essential to comprehend the development history and the current state of development on any open issues.
 
+# Release Checklist
+
+- Tag the release commit
+- Publish an artifact that corresponds the the tagged commit on Github
+- Publish the artifact on Maven
+- Rebuild the MPServer artifact and container
+- Publish the MPServer container
+
 # Local Development Setup
 
 We understand problems in setting-up database backend and that a developer would need to build ModelPolisher multiple times and making required changes in `java` Dockerfile will be a tedious task.
